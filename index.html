@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Karlapati Sai Kumar — Full Stack .NET Engineer</title>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="cursor-dot"></div>
+<div class="cursor-outline"></div>
+<div class="noise"></div>
+<canvas id="particles-canvas"></canvas>
+
+<header class="header" id="header">
+    <a href="#home" class="logo">SK<span class="logo-dot">.</span></a>
+    <i class='bx bx-menu' id="menu-icon"></i>
+    <nav class="navbar">
+        <a href="#home"      class="nav-link active"><span class="nav-num">01</span>Home</a>
+        <a href="#about"     class="nav-link"><span class="nav-num">02</span>About</a>
+        <a href="#services"  class="nav-link"><span class="nav-num">03</span>Skills</a>
+        <a href="#portfolio" class="nav-link"><span class="nav-num">04</span>Projects</a>
+        <a href="#contact"   class="nav-link"><span class="nav-num">05</span>Contact</a>
+    </nav>
+</header>
+
+<section class="home" id="home">
+    <div class="home-left">
+        <div class="home-tag reveal-up" style="--delay:0.1s"><span class="tag-dot"></span>Available for opportunities</div>
+        <h1 class="home-title reveal-up" style="--delay:0.2s">
+            <span class="title-line">Karlapati</span>
+            <span class="title-line gradient-text">Sai Kumar</span>
+        </h1>
+        <div class="typed-wrapper reveal-up" style="--delay:0.35s">
+            <span class="typed-prefix">I build </span><span class="multiple-text"></span>
+        </div>
+        <p class="home-desc reveal-up" style="--delay:0.45s">Full Stack .NET Engineer at the intersection of enterprise software and Agentic AI. Building systems that don't just work — they think.</p>
+        <div class="home-cta reveal-up" style="--delay:0.55s">
+            <a href="#portfolio" class="btn btn-primary"><span>View Projects</span><i class='bx bx-right-arrow-alt'></i></a>
+            <a href="#contact" class="btn btn-ghost">Get In Touch</a>
+        </div>
+        <div class="social-row reveal-up" style="--delay:0.65s">
+            <a href="https://github.com/SaiKUMAR6632" target="_blank" class="social-link"><i class='bx bxl-github'></i></a>
+            <a href="https://www.linkedin.com/in/sai-kumar-64a434224/" target="_blank" class="social-link"><i class='bx bxl-linkedin'></i></a>
+            <a href="https://leetcode.com/ksaikumar_csm206632/" target="_blank" class="social-link"><i class='bx bx-code-alt'></i></a>
+            <div class="social-line"></div>
+            <span class="social-label">karlapatisaikumar7@gmail.com</span>
+        </div>
+    </div>
+    <div class="home-right reveal-right" style="--delay:0.3s">
+        <div class="photo-frame">
+            <div class="photo-glow"></div>
+            <img src="photo.png" alt="Karlapati Sai Kumar" class="profile-photo">
+            <div class="photo-badge badge-1"><i class='bx bx-trophy'></i><span>Gold Medalist</span></div>
+            <div class="photo-badge badge-2"><i class='bx bx-code-alt'></i><span>400+ DSA</span></div>
+            <div class="photo-ring ring-1"></div>
+            <div class="photo-ring ring-2"></div>
+        </div>
+    </div>
+    <div class="scroll-indicator"><div class="scroll-line"></div><span>Scroll</span></div>
+</section>
+
+<section class="about" id="about">
+    <div class="about-visual">
+        <div class="about-photo-wrap">
+            <img src="photo1.jpeg" alt="Karlapati Sai Kumar">
+            <div class="about-glow"></div>
+        </div>
+        <div class="cert-stack">
+            <div class="cert-card"><i class='bx bxl-microsoft'></i><span>AZ-204</span></div>
+            <div class="cert-card"><i class='bx bxl-microsoft'></i><span>DP-700</span></div>
+            <div class="cert-card"><i class='bx bx-data'></i><span>Databricks Pro</span></div>
+        </div>
+    </div>
+    <div class="about-content">
+        <p class="section-label">Who I Am</p>
+        <h2 class="section-title">Building the future,<br><span class="gradient-text">one system at a time.</span></h2>
+        <p class="about-text">I'm a Software Engineer at <strong>Kanerika Software Pvt Ltd</strong>, Hyderabad with 2+ years crafting production-grade full-stack applications. I specialize in <strong>.NET Core, C#, React, Angular</strong>, and <strong>Azure</strong> cloud services.</p>
+        <p class="about-text" style="margin-top:1.5rem;">My passion lives at the intersection of enterprise .NET engineering and <strong>Agentic AI, GenAI, and LLM integration</strong>. I believe the best software isn't just functional — it's intelligent, resilient, and built to last.</p>
+        <div class="stats-row">
+            <div class="stat-item"><span class="stat-num" data-target="2">0</span><span class="stat-suffix">+</span><span class="stat-label">Years Exp</span></div>
+            <div class="stat-item"><span class="stat-num" data-target="400">0</span><span class="stat-suffix">+</span><span class="stat-label">DSA Solved</span></div>
+            <div class="stat-item"><span class="stat-num" data-target="10">0</span><span class="stat-suffix">+</span><span class="stat-label">Certs</span></div>
+            <div class="stat-item"><span class="stat-num" data-target="85">0</span><span class="stat-suffix">%</span><span class="stat-label">CGPA</span></div>
+        </div>
+    </div>
+</section>
+
+<section class="services" id="services">
+    <div class="section-header">
+        <p class="section-label">What I Do</p>
+        <h2 class="section-title">Areas of <span class="gradient-text">Expertise</span></h2>
+    </div>
+    <div class="services-container">
+        <div class="services-box" data-index="01"><div class="box-icon"><i class='bx bx-code-block'></i></div><h3>Full Stack .NET</h3><p>ASP.NET Core, C#, Entity Framework Core, REST APIs — MVC, CQRS, Repository, Factory patterns. Versioned APIs and Polly resilience.</p><div class="skill-tags"><span>.NET 8</span><span>C#</span><span>EF Core</span><span>CQRS</span><span>SQL</span><span>Linq</span></div></div>
+        <div class="services-box" data-index="02"><div class="box-icon"><i class='bx bx-brain'></i></div><h3>GenAI & Agentic AI</h3><p>AI-powered agent systems with LLM integration, n8n workflow automation, and agentic pipelines. Real-time AI transcription and intelligent automation.</p><div class="skill-tags"><span>GenAI</span><span>LLM</span><span>n8n</span><span>Agents</span></div></div>
+        <div class="services-box" data-index="03"><div class="box-icon"><i class='bx bxl-react'></i></div><h3>Frontend Engineering</h3><p>Modern UIs with React (Hooks, Context API, custom hooks) and Angular (RBAC, services, modular components). TypeScript, Tailwind, Material UI.</p><div class="skill-tags"><span>React</span><span>Angular</span><span>TypeScript</span><span>Tailwind</span></div></div>
+        <div class="services-box" data-index="04"><div class="box-icon"><i class='bx bxl-microsoft'></i></div><h3>Azure Cloud</h3><p>Azure Key Vault, Functions, Blob Storage, Azure AD, and Application Insights. Cloud-native .NET backends for secure, scalable, observable production systems.</p><div class="skill-tags"><span>Key Vault</span><span>Functions</span><span>Blob Storage</span><span>AZ-204</span><span>Application Insights</span></div></div>
+        <div class="services-box" data-index="05"><div class="box-icon"><i class='bx bx-sitemap'></i></div><h3>System Design & Databricks</h3><p>HLD/LLD architecture with clear API contracts, security models, and operational runbooks. SQL Server, query optimization, Databricks Data Engineering.</p><div class="skill-tags"><span>HLD/LLD</span><span>SQL Server</span><span>Databricks</span><span>Microservices</span><span>DP-700</span></div></div>
+        <div class="services-box" data-index="06"><div class="box-icon"><i class='bx bx-shield-quarter'></i></div><h3>Security & Compliance</h3><p>GDPR-compliant audit logging with PII masking, Azure Key Vault secrets, RBAC, circuit breaker patterns with Dead Letter Queue fallbacks.</p><div class="skill-tags"><span>GDPR</span><span>RBAC</span><span>Polly</span><span>DLQ</span></div></div>
+    </div>
+</section>
+
+<section class="portfolio" id="portfolio">
+    <div class="section-header">
+        <p class="section-label">My Work</p>
+        <h2 class="section-title">Featured <span class="gradient-text">Projects</span></h2>
+    </div>
+    <div class="portfolio-container">
+        <div class="portfolio-card card-wide">
+            <div class="card-bg" style="--card-hue:195deg;"></div>
+            <div class="card-inner">
+                <div class="card-header"><span class="card-badge contributor">Contributor @ Kanerika</span><span class="card-year">2026</span></div>
+                <div class="card-icon"><i class='bx bx-bot'></i></div>
+                <h3 class="card-title">JARVIS – AI Scrum Master Agent</h3>
+                <p class="card-desc">AI-powered bot that joins Microsoft Teams meetings programmatically, captures per-speaker unmixed PCM 16kHz audio streams, and forwards them to a downstream AI service for automated transcription and speaker diarization.</p>
+                <div class="card-tech"><span>.NET 8</span><span>ASP.NET Core</span><span>React</span><span>Graph SDK</span><span>Azure</span><span>Polly</span><span>Serilog</span><span>Docker</span><span>Postman</span><span>Python</span><span>AI</span></div>
+            </div>
+        </div>
+        <div class="portfolio-card">
+            <div class="card-bg" style="--card-hue:260deg;"></div>
+            <div class="card-inner">
+                <div class="card-header"><span class="card-badge contributor">Contributor @ Kanerika</span><span class="card-year">2025</span></div>
+                <div class="card-icon"><i class='bx bx-transfer'></i></div>
+                <h3 class="card-title">Tableau → Power BI Migration</h3>
+                <p class="card-desc">One-click dashboard migration automation tool with complex transformation logic for Sets, Groups, Bins, and Image-based Navigation.</p>
+                <div class="card-tech"><span>Angular</span><span>.NET Core</span><span>EF Core</span><span>Azure Functions</span><span>SQL</span></div>
+            </div>
+        </div>
+        <div class="portfolio-card">
+            <div class="card-bg" style="--card-hue:155deg;"></div>
+            <div class="card-inner">
+                <div class="card-header"><span class="card-badge contributor">Contributor @ Kanerika</span><span class="card-year">2024</span></div>
+                <div class="card-icon"><i class='bx bx-package'></i></div>
+                <h3 class="card-title">Logistics Management Platform</h3>
+                <p class="card-desc">Full-stack logistics instruction system with RBAC, Quill rich-text editor, Azure Blob Storage, and event-triggered Azure Functions serving users across multiple countries.</p>
+                <div class="card-tech"><span>Angular</span><span>.NET Core</span><span>Azure Blob</span><span>SQL Server</span></div>
+            </div>
+        </div>
+        <div class="portfolio-card">
+            <div class="card-bg" style="--card-hue:30deg;"></div>
+            <div class="card-inner">
+                <div class="card-header"><span class="card-badge personal">Personal Project</span><span class="card-year">2023</span></div>
+                <div class="card-icon"><i class='bx bx-line-chart'></i></div>
+                <h3 class="card-title">Financial Dashboard – MERN</h3>
+                <p class="card-desc">Real-time financial metrics dashboard with ML-powered predictive analytics built with React.js, TypeScript, Node.js, Express, and MongoDB.</p>
+                <div class="card-tech"><span>React</span><span>TypeScript</span><span>Node.js</span><span>MongoDB</span><span>ML</span></div>
+                <div class="card-links">
+                    <a href="https://visual-magix.vercel.app/" target="_blank">Live <i class='bx bx-link-external'></i></a>
+                    <a href="https://github.com/SaiKUMAR6632/VISUAL-MAGIX" target="_blank">Code <i class='bx bxl-github'></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="portfolio-card github-card">
+            <div class="card-inner github-inner">
+                <i class='bx bxl-github github-big-icon'></i>
+                <h3 class="card-title">More on GitHub</h3>
+                <p class="card-desc">Explore more projects, experiments, and open source work.</p>
+                <a href="https://github.com/SaiKUMAR6632" target="_blank" class="btn btn-primary" style="margin-top:2rem;"><span>View Profile</span><i class='bx bxl-github'></i></a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="contact" id="contact">
+    <div class="contact-bg-text">CONNECT</div>
+    <div class="section-header">
+        <p class="section-label">Let's Talk</p>
+        <h2 class="section-title">Get In <span class="gradient-text">Touch</span></h2>
+        <p class="contact-sub">Interested in opportunities at the intersection of .NET engineering and Agentic AI.</p>
+    </div>
+    <div class="contact-wrapper">
+        <div class="contact-info">
+            <a href="mailto:karlapatisaikumar7@gmail.com" class="contact-item">
+                <div class="contact-icon"><i class='bx bx-envelope'></i></div>
+                <div><h4>Email</h4><span>karlapatisaikumar7@gmail.com</span></div>
+                <i class='bx bx-right-arrow-alt contact-arrow'></i>
+            </a>
+            <a href="https://www.linkedin.com/in/sai-kumar-64a434224/" target="_blank" class="contact-item">
+                <div class="contact-icon"><i class='bx bxl-linkedin'></i></div>
+                <div><h4>LinkedIn</h4><span>linkedin.com/in/sai-kumar-64a434224</span></div>
+                <i class='bx bx-right-arrow-alt contact-arrow'></i>
+            </a>
+            <a href="https://github.com/SaiKUMAR6632" target="_blank" class="contact-item">
+                <div class="contact-icon"><i class='bx bxl-github'></i></div>
+                <div><h4>GitHub</h4><span>github.com/SaiKUMAR6632</span></div>
+                <i class='bx bx-right-arrow-alt contact-arrow'></i>
+            </a>
+            <a href="https://leetcode.com/ksaikumar_csm206632/" target="_blank" class="contact-item">
+                <div class="contact-icon"><i class='bx bx-code-alt'></i></div>
+                <div><h4>LeetCode</h4><span>400+ Problems Solved</span></div>
+                <i class='bx bx-right-arrow-alt contact-arrow'></i>
+            </a>
+        </div>
+
+        <!-- Web3Forms — Zero CORS, no activation needed -->
+        <form class="contact-form" id="contactForm">
+            <!-- REPLACE with your key from https://web3forms.com -->
+            <input type="hidden" name="access_key" id="w3f_key" value="YOUR_WEB3FORMS_ACCESS_KEY">
+            <input type="hidden" name="subject" value="New Portfolio Message — Karlapati Sai Kumar">
+            <input type="checkbox" name="botcheck" style="display:none;">
+
+            <div class="form-group">
+                <input type="text" id="fname" name="name" placeholder=" " required>
+                <label for="fname">Full Name</label>
+            </div>
+            <div class="form-group">
+                <input type="email" id="femail" name="email" placeholder=" " required>
+                <label for="femail">Email Address</label>
+            </div>
+            <div class="form-group">
+                <input type="text" id="fsubject" name="subject_line" placeholder=" " required>
+                <label for="fsubject">Subject</label>
+            </div>
+            <div class="form-group">
+                <textarea id="fmessage" name="message" rows="5" placeholder=" " required></textarea>
+                <label for="fmessage">Message</label>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full" id="submitBtn">
+                <span>Send Message</span>
+                <i class='bx bx-send'></i>
+            </button>
+            <div id="formStatus" style="margin-top:1.5rem;"></div>
+        </form>
+    </div>
+</section>
+
+<footer class="footer">
+    <p>&copy; 2025 Karlapati Sai Kumar &nbsp;·&nbsp; Full Stack .NET Engineer</p>
+    <a href="#home" class="footer-top"><i class='bx bx-chevron-up'></i></a>
+</footer>
+
+<script src="https://unpkg.com/typed.js@2.0.16/dist/typed.umd.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
